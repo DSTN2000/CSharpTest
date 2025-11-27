@@ -1,5 +1,10 @@
 namespace Models.Abstractions;
 
+using System.Xml.Serialization;
+using Models;
+
+[XmlInclude(typeof(Manager))]
+[XmlInclude(typeof(Worker))]
 public abstract class Employee
 {
     private string _lastName = "Unknown";
@@ -12,7 +17,7 @@ public abstract class Employee
 
     public ushort BirthYear {
         get => _birthYear;
-        set => _birthYear = (value > 0 && value < 2025) ? value : (ushort)2000;
+        set => _birthYear = (value > 0 && value < 2023-18) ? value : (ushort)2000;
     }
 
     protected Employee() { }
