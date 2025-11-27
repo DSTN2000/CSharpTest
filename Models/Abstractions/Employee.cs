@@ -10,9 +10,9 @@ public abstract class Employee
         set => _lastName = string.IsNullOrEmpty(value) ? "Unknown" : value;
     }
 
-    public string BirthYear {
+    public ushort BirthYear {
         get => _birthYear;
-        set => (value > 0 && value < 2025) ? value : 2000;
+        set => _birthYear = (value > 0 && value < 2025) ? value : (ushort)2000;
     }
 
     protected Employee() { }
