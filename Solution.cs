@@ -26,5 +26,17 @@ writer.WriteLine("---\n");
 #region Subtasks
 // 1. Determining whether the company has at least one manager under 30 years old
 bool found = staffSet.Exists(x => x.Age < 30);
-Console.WriteLine($"Employees under 30 years of age " + (found ? "found" : "not found"));
+Console.WriteLine($"Employees under 30 years of age " + (found ? "found" : "not found")+"\n---\n");
+writer.WriteLine($"Employees under 30 years of age " + (found ? "found" : "not found")+"\n---\n");
+
+// 2. Sort by age
+staffSet.Sort((employee1, employee2) => employee1.Age.CompareTo(employee2.Age));
+Console.WriteLine("Sorted Staff Set (by age, ascending):\n");
+Console.WriteLine(staffSet);
+writer.WriteLine("Sorted Staff Set (by age, ascending):\n");
+writer.WriteLine(staffSet);
+
+// 3. Print the youngest employee
+Console.WriteLine($"---\nYoungest employee:\n" + staffSet[0]);
+writer.WriteLine($"---\nYoungest employee:\n" + staffSet[0]);
 #endregion

@@ -2,3 +2,35 @@
 Initial Staff Set
 ---
 
+Employees under 30 years of age found
+---
+
+Sorted Staff Set (by age, ascending):
+
+List of Employees:
+Worker
+Last Name: James
+Birth year: 2004
+Hourly Rate: 2
+Hours Worked: 83
+
+Worker
+Last Name: Simpson
+Birth year: 2002
+Hourly Rate: 1
+Hours Worked: 63
+
+Worker
+Last Name: Simpson
+Birth year: 1994
+Hourly Rate: 9
+Hours Worked: 26
+
+
+---
+Youngest employee:
+Worker
+Last Name: James
+Birth year: 2004
+Hourly Rate: 2
+Hours Worked: 83

@@ -2,13 +2,20 @@
 <ArrayOfEmployee xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Employee xsi:type="Worker">
     <LastName>James</LastName>
-    <BirthYear>1993</BirthYear>
-    <HourlyRate>4</HourlyRate>
-    <HoursWorked>51</HoursWorked>
+    <BirthYear>2004</BirthYear>
+    <HourlyRate>2</HourlyRate>
+    <HoursWorked>83</HoursWorked>
   </Employee>
-  <Employee xsi:type="Manager">
-    <LastName>Smith</LastName>
-    <BirthYear>1997</BirthYear>
-    <Salary>839651</Salary>
+  <Employee xsi:type="Worker">
+    <LastName>Simpson</LastName>
+    <BirthYear>2002</BirthYear>
+    <HourlyRate>1</HourlyRate>
+    <HoursWorked>63</HoursWorked>
+  </Employee>
+  <Employee xsi:type="Worker">
+    <LastName>Simpson</LastName>
+    <BirthYear>1994</BirthYear>
+    <HourlyRate>9</HourlyRate>
+    <HoursWorked>26</HoursWorked>
   </Employee>
 </ArrayOfEmployee>
