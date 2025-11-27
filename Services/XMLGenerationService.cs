@@ -40,7 +40,7 @@ public class XMLGenerationService
         {
             return new Manager(
                 lastNames[_rng.Next(lastNames.Length)],
-                (ushort)_rng.Next(2023-100, 2023-18),
+                (ushort)_rng.Next(2023-50, 2023-18),
                 (int)_rng.Next(30_000, 1_000_000)
             );
         }
@@ -48,7 +48,7 @@ public class XMLGenerationService
         {
             return new Worker(
                 lastNames[_rng.Next(lastNames.Length)],
-                (ushort)_rng.Next(2023-100, 2023-18),
+                (ushort)_rng.Next(2023-50, 2023-18),
                 (int)_rng.Next(0, 10),
                 (ushort)_rng.Next(6*4, 12*7)
             );

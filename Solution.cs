@@ -25,5 +25,6 @@ writer.WriteLine("---\n");
 
 #region Subtasks
 // 1. Determining whether the company has at least one manager under 30 years old
-// TODO
+bool found = staffSet.Exists(x => x.Age < 30);
+Console.WriteLine($"Employees under 30 years of age " + (found ? "found" : "not found"));
 #endregion
