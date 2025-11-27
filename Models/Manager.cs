@@ -16,6 +16,6 @@ public class Manager : Employee
     }
     public override string ToString()
     {
-        return base.ToString() + $"Salary: {Salary}";
+        return "Manager\n" + base.ToString() + $"\nSalary: ${Salary}";
     }
 }

@@ -24,6 +24,6 @@ public class Worker : Employee
     }
     public override string ToString()
     {
-        return base.ToString() + $"Hourly Rate: {HourlyRate}\nHours Worked: {HoursWorked}";
+        return "Worker\n" + base.ToString() + $"\nHourly Rate: {HourlyRate}\nHours Worked: {HoursWorked}";
     }
 }

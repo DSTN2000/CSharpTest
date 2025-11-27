@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfEmployee xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Employee xsi:type="Worker">
+    <LastName>Smith</LastName>
+    <BirthYear>1976</BirthYear>
+    <HourlyRate>8</HourlyRate>
+    <HoursWorked>46</HoursWorked>
+  </Employee>
+  <Employee xsi:type="Manager">
+    <LastName>Doe</LastName>
+    <BirthYear>1961</BirthYear>
+    <Salary>884847</Salary>
+  </Employee>
+  <Employee xsi:type="Manager">
+    <LastName>Snow</LastName>
+    <BirthYear>1977</BirthYear>
+    <Salary>664286</Salary>
+  </Employee>
+</ArrayOfEmployee>
