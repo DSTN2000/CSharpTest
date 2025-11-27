@@ -22,3 +22,8 @@ writer.WriteLine("\nInitial Staff Set");
 Console.WriteLine(staffSet);
 Console.WriteLine("---\n");
 writer.WriteLine("---\n");
+
+#region Subtasks
+// 1. Determining whether the company has at least one manager under 30 years old
+// TODO
+#endregion

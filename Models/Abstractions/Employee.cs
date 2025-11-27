@@ -20,6 +20,9 @@ public abstract class Employee
         set => _birthYear = (value > 0 && value < 2023-18) ? value : (ushort)2000;
     }
 
+    // helper property
+    public ushort Age => (ushort)(2023 - _birthYear);
+
     protected Employee() { }
     protected Employee(string lastName, ushort birthYear)
     {

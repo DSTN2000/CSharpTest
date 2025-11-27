@@ -5,7 +5,7 @@ using Models.Abstractions;
 
 public class Staff : List<Employee>
 {
-    public ushort AvgAge => (ushort)(2023 - this.Average(x => x.BirthYear));
+    public ushort AvgAge => (ushort)this.Average(x => x.Age);
     public override string ToString()
     {
         StringBuilder representation = new();
